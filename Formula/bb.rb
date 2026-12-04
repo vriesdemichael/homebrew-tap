@@ -1,28 +1,28 @@
 class Bb < Formula
   desc "A CLI for Bitbucket Data Center"
   homepage "https://github.com/vriesdemichael/bitbucket-data-center-cli"
-  version "6.1.0"
+  version "6.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_darwin_arm64_noupdate.tar.gz"
-      sha256 "bc15ac8f30edb1d13632cf8ddaaec8bec36c2a35d0365f3b8fdf495102b4e632"
+      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.2.0/bb_6.2.0_darwin_arm64_noupdate.tar.gz"
+      sha256 "d6541d85bec4eeb5465d93d2aeb36f7099121777d69132c894996593e0c04c90"
     end
     on_intel do
-      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_darwin_amd64_noupdate.tar.gz"
-      sha256 "cc4e0c583e9e3a45ae0c59001c5a1a31e7d722c4b1f610a64f79d01aed7713ac"
+      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.2.0/bb_6.2.0_darwin_amd64_noupdate.tar.gz"
+      sha256 "0e10259143256151e84ccfa09cc028474980be6fef58f7fb62a212b9b8522ebf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_linux_arm64_noupdate.tar.gz"
-      sha256 "c82ca2b1b79b2b6ec4b95fb8cd0418577ecf70ed5b4008bcf5b243038119dfa7"
+      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.2.0/bb_6.2.0_linux_arm64_noupdate.tar.gz"
+      sha256 "c8392943ff13d5c38dd5f001f322754d01946115052724348b55b849d3a26966"
     end
     on_intel do
-      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.1.0/bb_6.1.0_linux_amd64_noupdate.tar.gz"
-      sha256 "2cdcc76f033c36d9d1d3cf313b0be047a978d1aca52e42208e6ac38d21df2940"
+      url "https://github.com/vriesdemichael/bitbucket-data-center-cli/releases/download/v6.2.0/bb_6.2.0_linux_amd64_noupdate.tar.gz"
+      sha256 "9772fc0cd66fb5cfd0bdd3ed306fbc59d270bf5d4b81c9561b3636c3fb8f2d54"
     end
   end
 
