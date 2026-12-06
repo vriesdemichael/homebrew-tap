@@ -1,28 +1,28 @@
 class MmMcp < Formula
   desc "An MCP server for Mattermost"
   homepage "https://github.com/vriesdemichael/mm-mcp"
-  version "0.4.1"
+  version "0.4.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.1/mm-mcp_0.4.1_darwin_arm64.tar.gz"
-      sha256 "6f06b6e62efecb2408948fe10d7871d4e2fe517e6b928fd2f66294047d349cc8"
+      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.2/mm-mcp_0.4.2_darwin_arm64.tar.gz"
+      sha256 "6bbe847f574ade2d05f1d92b3688c3c44595fa26959fa89b1eeedf06493185a4"
     end
     on_intel do
-      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.1/mm-mcp_0.4.1_darwin_amd64.tar.gz"
-      sha256 "2986f07a082b725732015ac8818888fc9f0d1ca95c5a4041d0298dd79b008ac3"
+      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.2/mm-mcp_0.4.2_darwin_amd64.tar.gz"
+      sha256 "91928b5197d73e14a75b1ddb08c08a8851cf20d5f4eb04d6798f80fc7c6f405d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.1/mm-mcp_0.4.1_linux_arm64.tar.gz"
-      sha256 "77fcedfbd014216e6cf60aeb8cabf47f45b86e209bf7b7141efc1575ed6bc0d7"
+      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.2/mm-mcp_0.4.2_linux_arm64.tar.gz"
+      sha256 "da9363d075a40e6f35fcb7aa78b7c5bf0ec352f3ce021e526638dfb48a6697e8"
     end
     on_intel do
-      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.1/mm-mcp_0.4.1_linux_amd64.tar.gz"
-      sha256 "f9d4e77b40ff2b0359fd6f263e604309f35c14bf2723dd7c4d2a1c75fcd06269"
+      url "https://github.com/vriesdemichael/mm-mcp/releases/download/v0.4.2/mm-mcp_0.4.2_linux_amd64.tar.gz"
+      sha256 "aef5a94fbd2143b16475cd6e154427591e473d89252fa05ec537b6cc3cb4d299"
     end
   end
 
